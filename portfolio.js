@@ -1,0 +1,197 @@
+const portfolio = {
+  name: "Gabriel Conceição",
+  role: "Desenvolvedor Full Stack",
+  introduction:
+    "Sou um desenvolvedor entusiasta por tecnologia, sempre em busca de aprendizados e novos desafios.",
+  education: [
+    {
+      course: "Ciência da Computação",
+      institution: "Centro Universitário de Jaguariúna (UniFAJ)",
+      period: "2022 — 2025",
+      description: 
+      "Desenvolvi um Trabalho de Conclusão de Curso (TCC) sobre a Arquitetura Limpa com Microsserviços, implementei um sistema de delivery com 3 serviços independentes (cliente, pedido e pagamento), utilizando Java 17, Spring Boot 3.4.5, Docker, PostgreSQL e RabbitMQ. Apliquei os princípios de Clean Architecture, comunicação assíncrona e deploy com Docker Compose, resultando em um tempo médio de resposta de 1,5s nas APIs RESTful. Nota: 9,5.",
+    },
+  ],
+  experience: [
+    {
+      job: "Desenvolvedor de Aplicações",
+      seniority: "Estágio",
+      company: "IBM",
+      period: "03/10/2022 - 30/09/2024",
+      city: "Hortolândia, SP",
+      description: `
+      Atuei no desenvolvimento Full Stack de um portal interno de controle dos estagiários, focando na integração entre Java 17, Spring Boot 3 no back-end, Angular 13, TypeScript, bibliotecas Angular Material e Carbon Design System no front-end, e banco de dados relacional PostgreSQL.
+
+      Solucionei desafios relacionados à documentação técnica desatualizada do Carbon Design System por meio de pesquisa, garantindo a padronização da interface.
+
+      Utilizei Git para gerenciamento de código-fonte, aplicando o fluxo de branches, pull requests, merges e colaboração em equipe.
+
+      Participei de uma equipe de 5 pessoas, utilizando metodologias ágeis (Scrum) e contribuindo para a entrega do portal.
+
+      Concluí uma trilha técnica em Java EE, Spring Framework, APIs RESTful, Design Patterns e testes unitários com JUnit e Mockito.
+      `
+    }
+  ],
+  projects: [
+    {
+      name: "Sistema de Delivery",
+      description: "Sistema de delivery com microsserviços, utilizando Java 17, Spring Boot 3.4.5, Docker, PostgreSQL e RabbitMQ.",
+      stack: ["Java", "Spring Boot", "Docker", "PostgreSQL", "RabbitMQ"],
+      repository: "https://github.com/gameplaybiel/sistema_delivery",
+      demo: "",
+    },
+    {
+      name: "Budgeting",
+      description:
+        "Desenvolvi uma API inteligente para Reconhecimento de Fala com Inteligência Artificial utilizando Java 25, Spring Boot 4.1.1 e Spring AI.",
+      stack: ["Java", "Spring Boot", "Spring AI"],
+      repository: "https://github.com/gameplaybiel/budgeting",
+      demo: "",
+    },
+    {
+      name: "Projeto Final IBM Bob",
+      description:
+        "Ferramenta CLI de exploração de trilhas de aprendizagem para Backend com Java, com servidor MCP integrado, utilizando Node.js e TypeScript.",
+      stack: ["Node.js", "TypeScript", "Vitest", "MCP"],
+      repository: "https://github.com/gameplaybiel/projeto-final-ibm-bob",
+      demo: "",
+    },
+    {
+      name: "Agent",
+      description: "Desenvolvi um agente de IA em Python para automatizar o fluxo de tarefas e interagir com API do Trello.",
+      stack: ["Python", "ADK (Agent Development Kit)", "Google AI Studio", "Trello"],
+      repository: "https://github.com/gameplaybiel/Agent",
+      demo: "",
+    },
+    {
+      name: "Task Manager",
+      description: "Aplicação de gerenciamento de tarefas em Full Stack, utilizando .NET 10 e Angular 17.",
+      stack: [".NET 10", "C#", "Entity Framework Core", "SQL Server", "ORM", "Swagger", "Angular 17", "Material UI"],
+      repository: "https://github.com/gameplaybiel/task-manager-fullstack",
+      demo: "",
+    },
+    {
+      name: "DevBook",
+      description: "Uma aplicação de rede social que as publicações que contenham apenas em texto, utilizando Go e Golang.",
+      stack: ["Golang", "Go", "MySQL", "HTML", "CSS (Bootstrap)", "JavaScript (jQuery)", "JWT"],
+      repository: "https://github.com/gameplaybiel/devbook",
+      demo: "",
+    }
+  ],
+  skills:[
+  {
+    name: "Back-end",
+    items: [
+      "Java",
+      "Spring Boot",
+      "Spring Data JPA",
+      "Hibernate",
+      "Node.js",
+      ".NET",
+      "C#",
+      "Python",
+      "Go",
+      "APIs RESTful",
+    ],
+  },
+  {
+    name: "Arquitetura e boas práticas",
+    items: [
+      "Clean Architecture",
+      "Clean Code",
+      "Hexagonal Architecture",
+      "Domain-Driven Design",
+      "Design Patterns",
+      "Microsserviços",
+      "POO",
+    ],
+  },
+  {
+    name: "Banco de dados relacionais e não relacionais",
+    items: [
+      "PostgreSQL",
+      "MySQL",
+      "Oracle",
+      "SQL Server",
+      "MongoDB",
+    ],
+  },
+  {
+    name: "Front-end",
+    items: [
+      "HTML",
+      "CSS",
+      "SASS",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Angular",
+    ],
+  },
+  {
+    name: "DevOps, Cloud e ferramentas",
+    items: [
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Git",
+      "GitHub",
+      "GitLab",
+      "GitHub Actions",
+      "CI/CD",
+      "Maven",
+      "Gradle",
+      "JWT",
+      "OAuth 2.0",
+      "Postman",
+      "Insomnia"
+    ],
+  },
+  {
+    name: "Testes de software",
+    items: [
+      "JUnit",
+      "Mockito",
+      "Testes unitários",
+      "Testes de integração",
+      "TDD",
+      "BDD",
+    ],
+  },
+  {
+    name: "Mensageria e integração",
+    items: [
+      "RabbitMQ",
+      "Apache Kafka",
+      "Swagger/OpenAPI",
+    ],
+  },
+  {
+    name: "Metodologias ágeis",
+    items: [
+      "Scrum", 
+      "Kanban",
+      "Jira",
+      "Bitbucket",
+      "Azure DevOps",
+      "Revisões de código (Code Review)"
+    ]
+  },
+  {
+    name: "Inteligência artificial",
+    items: [
+      "ChatGPT",
+      "Claude Code",
+      "Google Gemini",
+      "GitHub Copilot",
+    ]
+  }
+],
+  email: "gabrielconceicao569@gmail.com",
+  links: [
+    { label: "GitHub", url: "https://github.com/gameplaybiel" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/gabrielconceicao18/" },
+  ],
+};
+
+export default portfolio;
