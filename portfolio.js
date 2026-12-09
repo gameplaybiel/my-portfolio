@@ -180,6 +180,7 @@ const portfolio = {
   {
     name: "Inteligência artificial",
     items: [
+      "IA Generativa",
       "ChatGPT",
       "Claude Code",
       "Google Gemini",
