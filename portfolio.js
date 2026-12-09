@@ -139,6 +139,7 @@ const portfolio = {
       "GitLab",
       "GitHub Actions",
       "CI/CD",
+      "Troubleshooting",
       "Maven",
       "Gradle",
       "JWT",
