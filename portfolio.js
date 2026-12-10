@@ -22,7 +22,7 @@ const portfolio = {
       description: `
       Atuei no desenvolvimento Full Stack de um portal interno de controle dos estagiários, focando na integração entre Java 17, Spring Boot 3 no back-end, Angular 13, TypeScript, bibliotecas Angular Material e Carbon Design System no front-end, e banco de dados relacional PostgreSQL.
 
-      Solucionei desafios relacionados à documentação técnica desatualizada do Carbon Design System por meio de pesquisa, garantindo a padronização da interface.
+      Solucionei desafios relacionados à documentação técnica do Carbon Design System por meio de pesquisa, garantindo a padronização da interface.
 
       Utilizei Git para gerenciamento de código-fonte, aplicando o fluxo de branches, pull requests, merges e colaboração em equipe.
 
