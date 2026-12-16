@@ -9,7 +9,7 @@ const portfolio = {
       institution: "Centro Universitário de Jaguariúna (UniFAJ)",
       period: "2022 — 2025",
       description: 
-      "Desenvolvi um Trabalho de Conclusão de Curso (TCC) sobre a Arquitetura Limpa com Microsserviços, implementei um sistema de delivery com 3 serviços independentes (cliente, pedido e pagamento), utilizando Java 17, Spring Boot 3.4.5, Docker, PostgreSQL e RabbitMQ. Apliquei os princípios de Clean Architecture, comunicação assíncrona e deploy com Docker Compose, resultando em um tempo médio de resposta de 1,5s nas APIs RESTful. Nota: 9,5.",
+      "Desenvolvi um Trabalho de Conclusão de Curso (TCC) sobre a Arquitetura Limpa com Microsserviços, implementei um sistema de delivery com 3 serviços independentes (cliente, pedido e pagamento), utilizando Java 17, Spring Boot 3.4.5, Docker, PostgreSQL e RabbitMQ. Apliquei os princípios de Clean Architecture, comunicação assíncrona e deploy com Docker Compose, resultando em um tempo médio de resposta de 1,5s nas APIs RESTful no Postman. Nota: 9,5.",
     },
   ],
   experience: [
