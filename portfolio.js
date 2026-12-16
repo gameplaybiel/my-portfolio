@@ -14,21 +14,18 @@ const portfolio = {
   ],
   experience: [
     {
-      job: "Desenvolvedor de Aplicações",
+      job: "Estagiário em Desenvolvimento de Aplicações",
       seniority: "Estágio",
       company: "IBM",
       period: "03/10/2022 - 30/09/2024",
       city: "Hortolândia, SP",
       description: `
-      Atuei no desenvolvimento Full Stack de um portal interno de controle dos estagiários, focando na integração entre Java 17, Spring Boot 3 no back-end, Angular 13, TypeScript, bibliotecas Angular Material e Carbon Design System no front-end, e banco de dados relacional PostgreSQL.
-
-      Solucionei desafios relacionados à documentação técnica do Carbon Design System por meio de pesquisa, garantindo a padronização da interface.
-
-      Utilizei Git para gerenciamento de código-fonte, aplicando o fluxo de branches, pull requests, merges e colaboração em equipe.
-
-      Participei de uma equipe de 5 pessoas, utilizando metodologias ágeis (Scrum) e contribuindo para a entrega do portal.
-
-      Concluí uma trilha técnica em Java EE, Spring Framework, APIs RESTful, Design Patterns e testes unitários com JUnit e Mockito.
+      Concluí uma trilha intensiva em Application Developer Java & Web Technologies com foco em Java EE, Spring Framework, APIs RESTful, Design Patterns e testes unitários.
+      Atuei em um projeto Full Stack já existente de um portal interno de gestão de matrículas de estagiários, compreendendo sua arquitetura e estrutura do código.
+      Trabalhei com integração entre back-end e front-end, utilizando Java 17, Spring Boot 3, banco de dados relacional PostgreSQL, Angular 13, TypeScript, bibliotecas Angular Material e Carbon Design System.
+      Realizei pesquisa de documentação técnica do Carbon Design System com foco na resolução de problemas para compreender seus componentes e padrões de interface, contribuindo para a padronização e consistência visual.
+      Utilizei Git para gerenciamento de código-fonte, acompanhando o fluxo de branches, pull requests, merges e colaboração em equipe.
+      Integrei uma equipe de 5 pessoas utilizando Scrum e vivenciando a dinâmica do ambiente corporativo.
       `
     }
   ],
@@ -87,8 +84,6 @@ const portfolio = {
       "Spring Data JPA",
       "Hibernate",
       "Node.js",
-      ".NET",
-      "C#",
       "Python",
       "Go",
       "APIs RESTful",
@@ -121,7 +116,6 @@ const portfolio = {
     items: [
       "HTML",
       "CSS",
-      "SASS",
       "JavaScript",
       "TypeScript",
       "React",
@@ -181,6 +175,10 @@ const portfolio = {
     name: "Inteligência artificial",
     items: [
       "IA Generativa",
+      "Machine Learning",
+      "LLM",
+      "NLP",
+      "Microsoft Copilot",
       "ChatGPT",
       "Claude Code",
       "Google Gemini",
