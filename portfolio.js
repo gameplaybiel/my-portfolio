@@ -20,12 +20,11 @@ const portfolio = {
       period: "03/10/2022 - 30/09/2024",
       city: "Hortolândia, SP",
       description: `
-      Concluí uma trilha intensiva em Application Developer Java & Web Technologies com foco em Java EE, Spring Framework, APIs RESTful, Design Patterns e testes unitários.
-      Atuei em um projeto Full Stack já existente de um portal interno de gestão de matrículas de estagiários, compreendendo sua arquitetura e estrutura do código.
-      Trabalhei com integração entre back-end e front-end, utilizando Java 17, Spring Boot 3, banco de dados relacional PostgreSQL, Angular 13, TypeScript, bibliotecas Angular Material e Carbon Design System.
-      Realizei pesquisa de documentação técnica do Carbon Design System com foco na resolução de problemas para compreender seus componentes e padrões de interface, contribuindo para a padronização e consistência visual.
-      Utilizei Git para gerenciamento de código-fonte, acompanhando o fluxo de branches, pull requests, merges e colaboração em equipe.
-      Integrei uma equipe de 5 pessoas utilizando Scrum e vivenciando a dinâmica do ambiente corporativo.
+      Concluí uma trilha intensiva em Application Developer Java & Web Technologies com foco em Java EE, Spring Framework, APIs RESTful, Design Patterns e testes unitários (JUnit e Mockito).
+      Integrei uma equipe de 5 pessoas em um portal interno de gestão de matrículas de estagiários, compreendendo sua arquitetura e estrutura do código-fonte.
+      Analisei o fluxo de comunicação entre back-end e front-end do portal, tendo contato com tecnologias como Java 17, Spring Boot 3, banco de dados relacional PostgreSQL, Angular 13, TypeScript e as bibliotecas Angular Material e Carbon Design System.
+      Realizei pesquisas na documentação de Design System oficial da IBM com foco na resolução de problemas para compreender seus componentes e padrões de interface.
+      Atuei em ambiente ágil Scrum e utilizei Git para gerenciamento de código-fonte, realizando a clonagem de repositório, criação e troca de branches para rodar e testar o projeto localmente, acompanhando pull requests, merges e colaboração em equipe.
       `
     }
   ],
