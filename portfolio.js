@@ -20,7 +20,7 @@ const portfolio = {
       period: "03/10/2022 - 30/09/2024",
       city: "Hortolândia, SP",
       description: `
-      Concluí trilha intensiva em Application Developer Java & Web Technologies, abrangendo o ciclo de desenvolvimento de software (SDLC) e desenvolvimento de aplicações práticas em Java 11 (Java EE 8, Servlets, JSP, Spring Framework/Spring Boot, JDBC, APIs RESTful, injeção de dependência), fundamentos web (TypeScript/HTML/CSS/JavaScript), Design Patterns, POO, testes unitários e de integração (JUnit e Mockito). 
+      Concluí trilha intensiva em Application Developer Java & Web Technologies (SDLC, POO, Design Patterns), desenvolvendo aplicações práticas com Java 11, Java EE 8 (Servlets, JDBC, JSP), Spring Framework/Spring Boot (APIs RESTful e injeção de dependência), HTML/CSS/JavaScript/TypeScript e testes com JUnit e Mockito.
       Integrei uma equipe de 5 pessoas em um portal interno de gestão de matrículas de estagiários, compreendendo sua arquitetura e estrutura do código-fonte.
       Analisei o fluxo de comunicação entre back-end e front-end do portal, tendo contato com tecnologias como Java 17, Spring Boot 3, banco de dados relacional PostgreSQL, Angular 13, TypeScript e as bibliotecas Angular Material e Carbon Design System.
       Realizei pesquisas na documentação de Design System oficial da IBM com foco na resolução de problemas para compreender seus componentes e padrões de interface.
