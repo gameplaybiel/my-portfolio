@@ -20,7 +20,13 @@ function Experiencia({ entries }) {
               <h3>{entry.job}</h3>
               <p className="timeline-company">{entry.company}</p>
               <p className="timeline-city">{entry.city}</p>
+              {Array.isArray(entry.description) ? (<ul className="body-copy">
+                {entry.description.map((desc, index) => (
+                  <li key={index}>{desc}</li>
+                ))}
+              </ul>) : (
               <p className="body-copy">{entry.description}</p>
+              )}
             </div>
           </article>
         ))}
