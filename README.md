@@ -21,25 +21,25 @@ Portfólio pessoal de desenvolvimento Full Stack, criado para apresentar minha f
 
 ## Organização do projeto
 
-```text
+```
 my-portfolio/
 ├── index.html
 ├── portfolio.js
 ├── vite.config.js
-└── public/
-   └── favicon.png
+├── public/
+│   └── favicon.png
 └── src/
     ├── App.jsx
     ├── App.css
     ├── index.css
     ├── main.jsx
+    ├── Experience/
+    │   └── Experience.jsx
     └── components/
         ├── Contacts/
         │   └── Contato.jsx
         ├── Formation/
         │   └── Formacao.jsx
-        ├── Experience/
-        │   └── Experience.jsx
         ├── Header/
         │   └── Header.jsx
         ├── Projects/
